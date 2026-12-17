@@ -63,4 +63,4 @@ See [PRIVACY.md](PRIVACY.md).
 
 ## Contact
 
-Through GitHub: [@a-3isa](https://github.com/a-3isa).
+Email: [a7med3isa000@gmail.com](mailto:a7med3isa000@gmail.com) · GitHub: [@a-3isa](https://github.com/a-3isa)
